@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MovieVerse</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #0f0f0f;
+      color: #ffffff;
+    }
+
+    /* ---------- HEADER ---------- */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background-color: #000;
+      position: sticky;
+      top: 0;
+    }
+
+    header h1 {
+      color: #e50914;
+    }
+
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    nav a:hover {
+      color: #e50914;
+    }
+
+    /* ---------- HERO SECTION ---------- */
+    .hero {
+      height: 90vh;
+      background: linear-gradient(to right, rgba(0,0,0,0.8), rgba(0,0,0,0.2)),
+                  url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba") center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      padding: 0 50px;
+    }
+
+    .hero-content {
+      max-width: 500px;
+    }
+
+    .hero h2 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 25px;
+      color: #ddd;
+    }
+
+    .hero button {
+      padding: 12px 25px;
+      border: none;
+      background-color: #e50914;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .hero button:hover {
+      background-color: #b20710;
+    }
+
+    /* ---------- GENRES ---------- */
+    .genres {
+      padding: 50px;
+    }
+
+    .genres h2 {
+      margin-bottom: 25px;
+    }
+
+    .genre-grid {
+      display: grid;
+      grid-template-columns: repeat(auto fit,minmax(150px, 1fr));
+      gap:15px;
+    }
+
+    .genre-card {
+      background-color: #1c1c1c;
+      padding: 30px;
+      text-align: center;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .genre-card:hover {
+      background-color: #e50914;
+    }
+
+    /* ---------- MOVIES ---------- */
+    .movies {
+      padding: 50px;
+    }
+
+    .movies h2 {
+      margin-bottom: 25px;
+    }
+
+    .movie-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+    }
+
+    .movie-card {
+      background-color: #1c1c1c;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .movie-card img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+    }
+
+    .movie-card .info {
+      padding: 15px;
+    }
+
+    .movie-card h3 {
+      font-size: 16px;
+      margin-bottom: 5px;
+    }
+
+    .movie-card span {
+      color: #f5c518;
+      font-size: 14px;
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      background-color: #000;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      color: #aaa;
+    }
+
+    /* ---------- RESPONSIVE ---------- */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+      }
+
+      nav {
+        margin-top: 10px;
+      }
+
+      .hero {
+        padding: 0 20px;
+        text-align: center;
+      }
+
+      .hero h2 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>MovieVerse</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Genres</a>
+      <a href="#">Trending</a>
+      <a href="#">About</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Explore Movies of Every Genre</h2>
+      <p>Action, Romance, Comedy, Thriller and more — all in one place.</p>
+      <button>Browse Movies</button>
+    </div>
+  </section>
+
+  <!-- GENRES -->
+  <section class="genres">
+    <h2>Movie Genres</h2>
+    <div class="genre-grid">
+      <div class="genre-card"><img src="action.jpg" height="150px" width="100px"><a href="options.html"><br>Action</a></div>
+      <div class="genre-card"><img src="love.jpg" height="150px" width="100px"><a href="love.html"><br>love</a></div>
+      <div class="genre-card"><img src="comedy.jpg" height="150px" width="100px"><a href="comedy.html"><br>comedy</a></div>
+      <div class="genre-card"><img src="thriller.jpg" height="150px" width="100px"><a href="thriller.html"><br>Thriller</a></div>
+      <div class="genre-card"><img src="horror.jpg" height="150px" width="100px"><a href="horror.html"><br>horror</a></div>
+      <div class="genre-card"><img src="drama.jpg" height="150px" width="100px"><a href="drama.html"><br>Drama</a></div>
+      <div class="genre-card"><img src="fantasy.jpg" height="150px" width="100px"><a href="fantasy.html"><br>fantasy</a></div>
+    </div>
+  </section>
+
+  <!-- MOVIES -->
+  <section class="movies">
+    <h2>Featured Movies</h2>
+    <div class="movie-grid">
+      <div class="movie-card">
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4" alt="">
+        <div class="info">
+          <h3>Action Movie</h3>
+          <span>⭐ 8.5</span>
+        </div>
+      </div>
+
+      <div class="movie-card">
+        <img src="https://images.unsplash.com/photo-1517602302552-471fe67acf66" alt="">
+        <div class="info">
+          <h3>Romantic Movie</h3>
+          <span>⭐ 8.0</span>
+        </div>
+      </div>
+
+      <div class="movie-card">
+        <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78" alt="">
+        <div class="info">
+          <h3>Thriller Movie</h3>
+          <span>⭐ 8.8</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 MovieVerse | All Rights Reserved
+  </footer>
+
+</body>
+</html>

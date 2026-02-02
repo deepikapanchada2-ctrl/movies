@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color:white;
+    color: #fff;
+    padding:0 ;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 32px;
+}
+
+.gallery {
+    display:grid;
+    grid-template-columns: repeat(auto fit, minmax(150px, 1fr));
+    gap: 10px;
+}
+
+.image-card {
+    overflow: hidden;
+    border-radius: 25px;
+    border-color: blue;
+}
+
+.image-card img {
+    width: 200px;
+    height: 300px;
+    object-fit: none;
+    transition: transform 0.4s ease;
+    cursor: pointer;
+    text-align:center;
+
+}
+
+.image-card img:hover {
+    transform: scale(1.1);
+}
